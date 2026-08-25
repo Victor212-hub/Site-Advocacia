@@ -41,7 +41,8 @@ Site-Advocacia/
 ├── script.js
 ├── img/
 │   ├── logo-al-advogados-associados.png   # arte oficial original, 1254 × 1254
-│   ├── logo-al-advogados-associados.webp  # versão otimizada, 1024 × 1024
+│   ├── logo-al-advogados-associados.webp  # versão otimizada usada no site, 1024 × 1024
+│   ├── logo_advocacia_adobe.png           # monograma legado preservado, sem uso no site
 │   ├── favicon-32.png                     # ícone derivado da marca, 32 × 32
 │   ├── apple-touch-icon.png               # ícone derivado da marca, 180 × 180
 │   └── arquivos legados preservados       # não são carregados pelo site

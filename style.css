@@ -383,10 +383,11 @@ address {
 }
 
 .brand--header img {
-  width: 68px;
-  height: 68px;
-  flex: 0 0 68px;
-  border-radius: 8px;
+  display: block;
+  width: 58px;
+  height: auto;
+  flex: 0 0 auto;
+  background: transparent;
   object-fit: contain;
 }
 
@@ -552,6 +553,7 @@ body.nav-open .site-nav {
 
 .hero-content {
   display: grid;
+  max-width: 60rem;
   justify-items: start;
 }
 
@@ -564,12 +566,15 @@ body.nav-open .site-nav {
 }
 
 .hero h1 {
-  max-width: 11ch;
+  max-width: 15ch;
   color: var(--white);
+  font-size: clamp(2.15rem, 5vw, 3.75rem);
+  letter-spacing: -0.025em;
+  line-height: 1.08;
 }
 
 .hero-lead {
-  max-width: 42rem;
+  max-width: 48rem;
   margin-top: 1.45rem;
   color: #f3f6f8;
   font-size: clamp(1.12rem, 3vw, 1.35rem);
@@ -577,7 +582,7 @@ body.nav-open .site-nav {
 }
 
 .hero-support {
-  max-width: 39rem;
+  max-width: 46rem;
   margin-top: 0.75rem;
   color: #afbfcc;
   font-size: 0.98rem;
@@ -1506,9 +1511,10 @@ body.nav-open .site-nav {
 }
 
 .brand--footer img {
-  width: 128px;
-  height: 128px;
-  flex: 0 0 128px;
+  display: block;
+  width: 136px;
+  height: auto;
+  flex: 0 0 auto;
   border-radius: 12px;
   object-fit: contain;
 }
@@ -1876,14 +1882,8 @@ body.nav-open .site-nav {
 
 /* Breakpoints */
 @media (max-width: 369px) {
-  .brand--header img {
-    width: 62px;
-    height: 62px;
-    flex-basis: 62px;
-  }
-
   .hero h1 {
-    font-size: 2.45rem;
+    font-size: 2rem;
   }
 
   .hero-media figcaption {
@@ -2065,9 +2065,7 @@ body.nav-open .site-nav {
   }
 
   .brand--header img {
-    width: 78px;
-    height: 78px;
-    flex-basis: 78px;
+    width: 64px;
   }
 
   .menu-toggle,
@@ -2140,7 +2138,7 @@ body.nav-open .site-nav {
 
   .hero {
     display: grid;
-    min-height: max(720px, calc(100svh - var(--header-height)));
+    min-height: max(640px, calc(100svh - var(--header-height)));
     align-items: center;
   }
 
