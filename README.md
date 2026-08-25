@@ -1,4 +1,4 @@
-# Advocacia Anderson Luciano — Site institucional 2.0
+# AL Advogados Associados — Site institucional 2.0
 
 Site institucional estático, responsivo e acessível para apresentação do escritório, organização de informações jurídicas gerais e contato com a equipe. A versão 2.0 preserva a identidade em azul-marinho, dourado e branco e torna a navegação mais útil sem realizar diagnóstico jurídico nem prometer resultados.
 
@@ -40,14 +40,11 @@ Site-Advocacia/
 ├── style.css
 ├── script.js
 ├── img/
-│   ├── frente_advocacia.jpeg          # original preservado
-│   ├── logo_advocacia_adobe.png       # original preservado
-│   ├── logo_advocia.png               # original preservado
-│   ├── fachada-escritorio.webp        # versão otimizada, 900 × 975
-│   ├── logo-anderson-luciano.webp     # versão otimizada, 960 × 960
-│   ├── logo-monograma.webp            # versão otimizada, 160 × 160
-│   ├── favicon-32.png                  # favicon, 32 × 32
-│   └── apple-touch-icon.png            # ícone Apple, 180 × 180
+│   ├── logo-al-advogados-associados.png   # arte oficial original, 1254 × 1254
+│   ├── logo-al-advogados-associados.webp  # versão otimizada, 1024 × 1024
+│   ├── favicon-32.png                     # ícone derivado da marca, 32 × 32
+│   ├── apple-touch-icon.png               # ícone derivado da marca, 180 × 180
+│   └── arquivos legados preservados       # não são carregados pelo site
 ├── robots.txt
 ├── sitemap.xml
 ├── .nojekyll
@@ -108,7 +105,7 @@ Os caminhos relativos de CSS, JavaScript e imagens não precisam ser alterados n
 
 ## Manutenção responsável
 
-- Não publique OAB, horários, e-mail, endereço, telefones ou nomes sem confirmação.
+- Não publique dados profissionais, horários ou canais de atendimento sem confirmação.
 - Não transforme os textos educativos em promessa de direito ou resultado.
 - Ao incluir uma nova área, atualize tanto o conteúdo exibido quanto os termos usados pela busca.
 - Comprima novas imagens e informe `width` e `height` no HTML para reduzir mudanças de layout.
@@ -116,14 +113,9 @@ Os caminhos relativos de CSS, JavaScript e imagens não precisam ser alterados n
 
 ## Informações que ainda precisam ser confirmadas
 
-- número de inscrição OAB/UF dos profissionais;
-- composição atual da equipe: os materiais originais e a fachada mencionam Dr. Anderson
-  Luciano, Dra. Ana Maria Costa e Dr. Ercio Costa, mas a versão pública anterior destacava
-  apenas Dr. Anderson Luciano;
 - horário exato de atendimento;
 - disponibilidade de atendimento remoto ou para outras cidades;
-- eventual atuação nas áreas Administrativa e de salário-maternidade, citadas somente na
-  fachada, e em Direito Penal, citado apenas nos metadados antigos;
+- eventual inclusão de outras áreas de atuação além das já publicadas;
 - qualificação completa do responsável pelo tratamento de dados, caso o aviso técnico de
   privacidade seja convertido em uma política jurídica abrangente.
 
