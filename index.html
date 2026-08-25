@@ -1,360 +1,945 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2036">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="description"
-    content="Escritório de Advocacia Anderson Luciano — Serviços jurídicos de alta qualidade em Salvador, BA. Direito Civil, Penal, Trabalhista, Previdenciário, Empresarial e de Família." />
+    content="Advocacia Anderson Luciano em Salvador, BA. Conheça as áreas de atuação, documentos que podem ser analisados e canais de contato do escritório.">
 
-  <!-- ======= FAVICON ======= -->
-  <link rel="icon" href="./img/logo_advocia.png" type="image/png" />
+  <title>Advocacia Anderson Luciano | Salvador — BA</title>
 
-  <!-- ======= OPEN GRAPH (WhatsApp, redes sociais) ======= -->
-  <meta property="og:title" content="Advocacia Anderson Luciano | Salvador – BA" />
+  <link rel="canonical" href="https://victor212-hub.github.io/Site-Advocacia/">
+  <link rel="icon" href="./img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+  <link rel="preload" href="./img/logo-anderson-luciano.webp" as="image" type="image/webp">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Advocacia Anderson Luciano">
+  <meta property="og:title" content="Advocacia Anderson Luciano | Salvador — BA">
   <meta property="og:description"
-    content="Escritório de advocacia em Salvador, BA. Atendimento em Direito Civil, Penal, Trabalhista, Previdenciário, Empresarial e de Família." />
-  <meta property="og:image" content="./img/foto_frente_advocacia.jpeg" />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="pt_BR" />
+    content="Informações sobre áreas de atuação, documentos e contato com o escritório em Salvador.">
+  <meta property="og:url" content="https://victor212-hub.github.io/Site-Advocacia/">
+  <meta property="og:image"
+    content="https://victor212-hub.github.io/Site-Advocacia/img/logo_advocia.png">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Identidade visual da Advocacia Anderson Luciano">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Advocacia Anderson Luciano | Salvador — BA">
+  <meta name="twitter:description"
+    content="Informações sobre áreas de atuação, documentos e contato com o escritório em Salvador.">
+  <meta name="twitter:image"
+    content="https://victor212-hub.github.io/Site-Advocacia/img/logo_advocia.png">
 
-  <title>Advocacia Anderson Luciano | Salvador – BA</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
-    rel="stylesheet" />
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 
-  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LegalService",
+      "name": "Advocacia Anderson Luciano",
+      "description": "Escritório de advocacia com atuação em questões previdenciárias, cíveis, bancárias, trabalhistas, empresariais e de família.",
+      "telephone": [
+        "+55 71 98317-1235",
+        "+55 71 2137-2322"
+      ],
+      "email": "andersonlucadv1530@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Augusto de Mendonça, nº 3",
+        "addressLocality": "Salvador",
+        "addressRegion": "BA",
+        "postalCode": "40415-030",
+        "addressCountry": "BR"
+      }
+    }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
 
-  <!-- ======= CABEÇALHO / NAVEGAÇÃO ======= -->
-  <header class="cabecalho">
-    <div class="cabecalho-interno">
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12.04 2a9.84 9.84 0 0 0-8.5 14.78L2 22l5.36-1.5A9.96 9.96 0 1 0 12.04 2Zm0 18.16a8.1 8.1 0 0 1-4.12-1.13l-.3-.18-3.18.89.9-3.1-.2-.32a8.13 8.13 0 1 1 6.9 3.84Zm4.46-6.08c-.24-.12-1.44-.71-1.66-.79-.23-.08-.39-.12-.55.12-.16.25-.63.79-.77.96-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21a7.31 7.31 0 0 1-1.36-1.69c-.14-.24-.01-.37.11-.5.11-.1.24-.28.36-.42.13-.15.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.3-.22.25-.85.84-.85 2.04 0 1.2.87 2.36 1 2.52.12.16 1.72 2.62 4.16 3.68.58.25 1.04.4 1.39.52.59.18 1.12.16 1.54.1.47-.07 1.44-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.23-.16-.47-.28Z">
+      </path>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+      <path d="m20 20-4-4" fill="none" stroke="currentColor" stroke-linecap="round"
+        stroke-width="2"></path>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor"
+        stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+    </symbol>
+    <symbol id="icon-balance" viewBox="0 0 24 24">
+      <path d="M12 3v18M5 6h14M7 6 3.5 12h7L7 6Zm10 0-3.5 6h7L17 6ZM7 21h10"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-bank" viewBox="0 0 24 24">
+      <path d="M3 9h18L12 3 3 9Zm2 3v6m4-6v6m6-6v6m4-6v6M3 21h18"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-file" viewBox="0 0 24 24">
+      <path d="M7 3h7l4 4v14H7V3Zm7 0v5h5M10 12h5m-5 4h5"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M20.8 5.8a5.4 5.4 0 0 0-7.7 0L12 6.9l-1.1-1.1a5.4 5.4 0 1 0-7.7 7.7L12 22l8.8-8.5a5.4 5.4 0 0 0 0-7.7Z"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24">
+      <path d="M9 7V4h6v3m6 4v9H3V8h18v3Zm0 0a20 20 0 0 1-18 0m8 0h2"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-family" viewBox="0 0 24 24">
+      <circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+      <circle cx="17" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+      <path d="M2.5 20a5.5 5.5 0 0 1 11 0m0 0a4 4 0 0 1 8 0"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+      <path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-linecap="round"
+        stroke-linejoin="round" stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 3 4.5 6v5.5c0 4.5 3 7.7 7.5 9.5 4.5-1.8 7.5-5 7.5-9.5V6L12 3Zm-3 9 2 2 4-4"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"
+        fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"></path>
+      <circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M6.7 3h3l1.5 5-2 1.5a15 15 0 0 0 5.3 5.3l1.5-2 5 1.5v3c0 2-1.7 3.7-3.7 3.7C9.4 21 3 14.6 3 6.7 3 4.7 4.7 3 6.7 3Z"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <path d="M3 5h18v14H3V5Zm0 1 9 7 9-7"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-linecap="round"
+        stroke-linejoin="round" stroke-width="2"></path>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6m0-6-9 9M20 14v6H4V4h6"
+        fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+        stroke-width="1.8"></path>
+    </symbol>
+  </svg>
 
-      <img class="logo" src="./img/logo_advocacia_adobe.png" alt="Logo da advocacia sem fundo, apenas a logo 'AL'">
-      <!-- Checkbox oculto para o menu hamburguer funcionar só com CSS -->
-      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
-      <label for="menu-toggle" class="menu-label" aria-label="Abrir menu de navegação">
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Advocacia Anderson Luciano — voltar ao início">
+        <img src="./img/logo-monograma.webp" alt="" width="160" height="160">
+        <span class="brand-text">
+          <strong>Anderson Luciano</strong>
+          <span>Advocacia</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="navegacao-principal"
+        aria-expanded="false" aria-label="Abrir menu" data-menu-toggle>
         <span></span>
         <span></span>
         <span></span>
-      </label>
+      </button>
 
-      <nav class="navegacao" aria-label="Menu principal">
+      <button class="nav-backdrop" type="button" tabindex="-1" aria-label="Fechar menu"
+        data-nav-backdrop></button>
+
+      <nav class="site-nav" id="navegacao-principal" aria-label="Navegação principal">
         <ul>
-          <li><a href="#inicio">Início</a></li>
-          <li><a href="#quem-somos">Quem somos</a></li>
-          <li><a href="#atuacao">Áreas de atuação</a></li>
-          <li><a href="#localizacao">Localização</a></li>
-          <li><a href="#documentos">Documentos</a></li>
-          <li><a href="#contato" class="btn-cta">Fale conosco</a></li>
-          
+          <li><a href="#inicio" data-nav-link data-section-link>Início</a></li>
+          <li><a href="#escritorio" data-nav-link data-section-link>Escritório</a></li>
+          <li><a href="#atuacao" data-nav-link data-section-link>Áreas de atuação</a></li>
+          <li><a href="#documentos" data-nav-link data-section-link>Documentos</a></li>
+          <li><a href="#faq" data-nav-link data-section-link>Dúvidas frequentes</a></li>
+          <li><a href="#localizacao" data-nav-link data-section-link>Localização</a></li>
         </ul>
+        <a class="button button--compact button--gold nav-contact" href="#" target="_blank"
+          rel="noopener noreferrer" data-whatsapp data-nav-link>
+          <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          Contato
+        </a>
       </nav>
-
     </div>
   </header>
 
-  <main>
+  <main id="conteudo-principal">
+    <section class="hero" id="inicio" aria-labelledby="hero-title" data-nav-section>
+      <div class="hero-orb hero-orb--one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb--two" aria-hidden="true"></div>
 
-    <!-- ======= HERO / BOAS-VINDAS ======= -->
-    <section class="hero" id="inicio" aria-labelledby="titulo-hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+            Escritório de advocacia em Salvador — BA
+          </p>
+          <h1 id="hero-title">Advocacia Anderson Luciano</h1>
+          <p class="hero-lead">
+            Orientação e acompanhamento jurídico com clareza, responsabilidade e atenção às
+            particularidades de cada situação.
+          </p>
+          <p class="hero-support">
+            Atuação em questões previdenciárias, cíveis, bancárias, trabalhistas,
+            empresariais e de família.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button--gold" href="#" target="_blank" rel="noopener noreferrer"
+              data-whatsapp>
+              <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+              Falar com o escritório
+            </a>
+            <a class="button button--outline-light" href="#atuacao">
+              Conhecer áreas de atuação
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
+            </a>
+          </div>
+
+          <ul class="hero-principles" aria-label="Princípios de atendimento">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+              Atendimento personalizado
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+              Comunicação clara
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>
+              Análise individual
+            </li>
+          </ul>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-image-frame">
+            <img src="./img/logo-anderson-luciano.webp"
+              alt="Identidade visual da Advocacia Anderson Luciano" width="960" height="960"
+              fetchpriority="high" decoding="async">
+          </div>
+          <figcaption>
+            <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+            Atendimento no Bonfim, em Salvador
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="office section" id="escritorio" aria-labelledby="office-title"
+      data-nav-section>
+      <div class="container office-grid">
+        <figure class="office-photo" data-reveal>
+          <img src="./img/fachada-escritorio.webp"
+            alt="Fachada da Advocacia Anderson Luciano no bairro do Bonfim, em Salvador"
+            width="900" height="975" loading="lazy" decoding="async">
+          <figcaption>
+            <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+            Rua Augusto de Mendonça, nº 3 — Bonfim
+          </figcaption>
+        </figure>
+
+        <div class="office-content" data-reveal>
+          <p class="section-kicker">Sobre o escritório</p>
+          <h2 id="office-title">Atendimento jurídico com atenção a cada contexto</h2>
+          <p class="section-lead">
+            O escritório atua na orientação e no acompanhamento de questões jurídicas, com
+            comunicação clara e atenção às circunstâncias e à documentação apresentada.
+          </p>
+          <p>
+            Cada situação é avaliada individualmente conforme seus fatos e os critérios
+            jurídicos aplicáveis. O primeiro contato ajuda a identificar o assunto e os
+            documentos que podem ser úteis para uma análise.
+          </p>
+
+          <div class="principle-grid">
+            <article>
+              <span class="principle-number">01</span>
+              <h3>Atendimento personalizado</h3>
+              <p>Escuta voltada à compreensão das particularidades de cada situação.</p>
+            </article>
+            <article>
+              <span class="principle-number">02</span>
+              <h3>Acompanhamento jurídico</h3>
+              <p>Orientação durante as etapas relacionadas ao assunto apresentado.</p>
+            </article>
+            <article>
+              <span class="principle-number">03</span>
+              <h3>Comunicação clara</h3>
+              <p>Informações objetivas sobre documentos, alternativas e próximos passos.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="atuacao" aria-labelledby="services-title"
+      data-nav-section>
       <div class="container">
-        <p class="hero-subtitulo">Escritório de Advocacia</p>
-        <h1 id="titulo-hero">Dr. Anderson Luciano</h1>
-        <p class="hero-texto">
-          Bem-vindo ao site oficial do nosso escritório. Nossa missão é fornecer
-          <strong>serviços jurídicos de alta qualidade</strong>, com <strong>ética</strong>,
-          <strong>transparência</strong> e total dedicação aos nossos clientes.
+        <div class="section-heading section-heading--center" data-reveal>
+          <p class="section-kicker">Áreas de atuação</p>
+          <h2 id="services-title">Encontre informações sobre o seu caso</h2>
+          <p class="section-lead">
+            Pesquise uma área ou selecione uma das opções abaixo. O conteúdo é informativo e
+            não substitui a análise individual.
+          </p>
+        </div>
+
+        <div class="service-finder" data-reveal>
+          <label class="sr-only" for="service-search">Pesquisar uma área de atuação</label>
+          <div class="search-field">
+            <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+            <input id="service-search" type="search"
+              placeholder="Digite: aposentadoria, BPC, pensão, contrato..."
+              autocomplete="off" enterkeyhint="search" data-service-search>
+            <button type="button" class="search-clear" aria-label="Limpar busca"
+              data-search-clear hidden>Limpar</button>
+          </div>
+
+          <div class="filter-row" role="group" aria-label="Filtrar áreas por assunto">
+            <button type="button" class="filter-chip is-active" data-service-filter="all"
+              aria-pressed="true">Todas</button>
+            <button type="button" class="filter-chip" data-service-filter="previdenciario"
+              aria-pressed="false">Previdenciário</button>
+            <button type="button" class="filter-chip" data-service-filter="bancario"
+              aria-pressed="false">Bancário</button>
+            <button type="button" class="filter-chip" data-service-filter="civil"
+              aria-pressed="false">Cível e consumidor</button>
+            <button type="button" class="filter-chip" data-service-filter="trabalhista"
+              aria-pressed="false">Trabalhista</button>
+            <button type="button" class="filter-chip"
+              data-service-filter="familia-empresarial" aria-pressed="false">
+              Família e empresarial
+            </button>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <p role="status" aria-live="polite" aria-atomic="true" data-results-status>
+            13 áreas disponíveis.
+          </p>
+          <p>Selecione um card para ver detalhes.</p>
+        </div>
+
+        <ul class="service-grid" data-service-grid>
+          <li data-service-item data-category="previdenciario"
+            data-search="aposentadoria aposentadorias previdenciario inss cnis contribuição planejamento benefício revisão ações previdenciárias">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-clock"></use></svg>
+              <p class="service-category">Previdenciário</p>
+              <h3><button type="button" class="service-open"
+                data-service="aposentadorias">Aposentadorias</button></h3>
+              <p>Entenda modalidades e aspectos normalmente considerados na análise.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="previdenciario"
+            data-search="ações previdenciárias ação previdenciaria aposentadoria inss justiça federal indeferimento benefício">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-balance"></use></svg>
+              <p class="service-category">Previdenciário</p>
+              <h3><button type="button" class="service-open"
+                data-service="acoes-previdenciarias">Ações previdenciárias</button></h3>
+              <p>Conheça situações que podem exigir análise administrativa ou judicial.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="bancario"
+            data-search="revisão contrato contratos bancários bancario banco empréstimo financiamento renegociação crédito garantias superendividamento fraude digital">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-bank"></use></svg>
+              <p class="service-category">Bancário</p>
+              <h3><button type="button" class="service-open"
+                data-service="contratos-bancarios">Revisão de contratos bancários</button></h3>
+              <p>Saiba quais elementos de um contrato bancário podem ser examinados.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="civil"
+            data-search="consumidor consumo produto serviço cobrança fraude digital bancária fornecedor defeito fatura">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+              <p class="service-category">Cível e consumidor</p>
+              <h3><button type="button" class="service-open"
+                data-service="consumidor">Direito do Consumidor</button></h3>
+              <p>Entenda situações envolvendo produtos, serviços e cobranças.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="civil"
+            data-search="civil cível contratos obrigações responsabilidade indenização patrimônio notificação">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-balance"></use></svg>
+              <p class="service-category">Cível</p>
+              <h3><button type="button" class="service-open"
+                data-service="civil">Direito Civil</button></h3>
+              <p>Informações sobre contratos, obrigações e responsabilidade civil.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="previdenciario"
+            data-search="auxílio doença auxilio-doença incapacidade temporária benefício atestado laudo médico perícia inss">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-heart"></use></svg>
+              <p class="service-category">Previdenciário</p>
+              <h3><button type="button" class="service-open"
+                data-service="incapacidade-temporaria">Auxílio-doença / incapacidade</button></h3>
+              <p>Aspectos normalmente examinados em casos de incapacidade temporária.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="previdenciario"
+            data-search="pensão por morte pensao falecimento dependente dependência inss benefício">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-family"></use></svg>
+              <p class="service-category">Previdenciário</p>
+              <h3><button type="button" class="service-open"
+                data-service="pensao-por-morte">Pensão por morte</button></h3>
+              <p>Conheça os principais elementos considerados na análise do benefício.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="previdenciario"
+            data-search="bpc loas benefício assistencial idoso deficiência renda cadúnico inss assistência social">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-heart"></use></svg>
+              <p class="service-category">Previdenciário e assistencial</p>
+              <h3><button type="button" class="service-open"
+                data-service="bpc-loas">BPC / LOAS</button></h3>
+              <p>Entenda os critérios gerais do benefício assistencial.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="previdenciario"
+            data-search="revisão benefícios aposentadoria cálculo cnis carta concessão memória inss salário contribuição">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-file"></use></svg>
+              <p class="service-category">Previdenciário</p>
+              <h3><button type="button" class="service-open"
+                data-service="revisao-beneficios">Revisão de benefícios</button></h3>
+              <p>Saiba o que pode ser examinado no cálculo ou histórico de um benefício.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="bancario"
+            data-search="juros abusivos banco bancário taxa encargos cet contrato dívida empréstimo financiamento">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-bank"></use></svg>
+              <p class="service-category">Bancário</p>
+              <h3><button type="button" class="service-open"
+                data-service="juros-abusivos">Juros abusivos</button></h3>
+              <p>Entenda como juros e encargos contratuais podem ser analisados.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="trabalhista"
+            data-search="trabalhista trabalho emprego rescisão verbas jornada assédio salário carteira ctps">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-briefcase"></use></svg>
+              <p class="service-category">Trabalhista</p>
+              <h3><button type="button" class="service-open"
+                data-service="trabalhista">Direito Trabalhista</button></h3>
+              <p>Questões relacionadas ao vínculo, remuneração, jornada e rescisão.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="familia-empresarial"
+            data-search="empresarial empresa sociedade societário contrato comercial recuperação judicial negócio">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-briefcase"></use></svg>
+              <p class="service-category">Empresarial</p>
+              <h3><button type="button" class="service-open"
+                data-service="empresarial">Direito Empresarial</button></h3>
+              <p>Questões ligadas à organização e às relações contratuais de empresas.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+
+          <li data-service-item data-category="familia-empresarial"
+            data-search="família familia divórcio guarda pensão alimentícia alimentos união partilha inventário">
+            <article class="service-card">
+              <svg class="service-icon" aria-hidden="true"><use href="#icon-family"></use></svg>
+              <p class="service-category">Família</p>
+              <h3><button type="button" class="service-open"
+                data-service="familia">Direito de Família</button></h3>
+              <p>Informações sobre relações familiares e efeitos pessoais e patrimoniais.</p>
+              <span class="service-more" aria-hidden="true">
+                Saiba mais <svg class="icon"><use href="#icon-arrow"></use></svg>
+              </span>
+            </article>
+          </li>
+        </ul>
+
+        <div class="empty-state" data-empty-state hidden>
+          <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+          <h3>Nenhuma área encontrada</h3>
+          <p>Tente outro termo ou volte a visualizar todas as áreas.</p>
+          <button type="button" class="button button--navy" data-reset-search>
+            Ver todas as áreas
+          </button>
+        </div>
+
+        <p class="informative-note">
+          <svg class="icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
+          Conteúdo informativo. Cada situação depende de análise individual da documentação
+          e das circunstâncias do caso.
         </p>
-        <a href="https://wa.me/557183171235?text=Olá,%20gostaria%20de%20mais%20informações%20sobre%20os%20serviços."
-          class="btn-hero" target="_blank" rel="noopener noreferrer">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"
-            style="vertical-align: middle; margin-right: 8px;" aria-hidden="true">
-            <path
-              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-            <path
-              d="M12.001 2C6.478 2 2 6.478 2 12c0 1.887.525 3.647 1.436 5.152L2 22l4.98-1.393A9.955 9.955 0 0 0 12.001 22c5.523 0 10-4.477 10-10S17.524 2 12.001 2zm0 18.16a8.13 8.13 0 0 1-4.146-1.14l-.297-.176-3.023.846.826-2.982-.194-.307a8.13 8.13 0 0 1-1.257-4.401c0-4.494 3.657-8.15 8.15-8.15 4.494 0 8.15 3.656 8.15 8.15 0 4.494-3.656 8.15-8.15 8.15z" />
-          </svg>
-          Entre em contato
+      </div>
+    </section>
+
+    <section class="documents section" id="documentos" aria-labelledby="documents-title"
+      data-nav-section>
+      <div class="container">
+        <div class="documents-heading" data-reveal>
+          <div>
+            <p class="section-kicker section-kicker--light">Organize sua conversa</p>
+            <h2 id="documents-title">Documentos que podem ajudar na análise</h2>
+          </div>
+          <p>
+            Selecione um assunto para ver exemplos gerais. Não é necessário reunir tudo
+            antes do primeiro contato.
+          </p>
+        </div>
+
+        <div class="document-panel" data-reveal>
+          <div class="document-tabs" role="group" aria-label="Filtrar documentos por assunto">
+            <button type="button" class="document-tab is-active" data-document-filter="aposentadoria"
+              aria-pressed="true">Aposentadoria</button>
+            <button type="button" class="document-tab" data-document-filter="bpc"
+              aria-pressed="false">BPC / LOAS</button>
+            <button type="button" class="document-tab" data-document-filter="incapacidade"
+              aria-pressed="false">Auxílio / incapacidade</button>
+            <button type="button" class="document-tab" data-document-filter="pensao"
+              aria-pressed="false">Pensão por morte</button>
+            <button type="button" class="document-tab" data-document-filter="bancario"
+              aria-pressed="false">Bancário</button>
+          </div>
+
+          <div class="document-content">
+            <div class="document-intro">
+              <span class="document-icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-file"></use></svg>
+              </span>
+              <div>
+                <p>Alguns documentos que podem ser úteis para análise:</p>
+                <h3 data-document-topic>Aposentadoria</h3>
+              </div>
+            </div>
+
+            <ul class="document-list" data-document-list>
+              <li><span aria-hidden="true">✓</span>Extrato do CNIS (Meu INSS)</li>
+              <li><span aria-hidden="true">✓</span>Carteira de trabalho física ou digital</li>
+              <li><span aria-hidden="true">✓</span>Carnês e guias de contribuição (GPS)</li>
+              <li><span aria-hidden="true">✓</span>PPP e documentos de atividade especial</li>
+              <li><span aria-hidden="true">✓</span>Documentos de trabalho rural, quando pertinentes</li>
+              <li><span aria-hidden="true">✓</span>Cartas e decisões anteriores do INSS</li>
+            </ul>
+
+            <div class="document-advice">
+              <p>
+                <strong>A documentação necessária pode variar conforme cada situação.</strong>
+                Aguarde orientação antes de enviar documentos ou dados sensíveis.
+              </p>
+              <a class="button button--gold" href="#" target="_blank" rel="noopener noreferrer"
+                data-whatsapp>
+                <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Falar com o escritório
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-title" data-nav-section>
+      <div class="container faq-grid">
+        <div class="faq-heading" data-reveal>
+          <p class="section-kicker">Dúvidas frequentes</p>
+          <h2 id="faq-title">Informações para o primeiro contato</h2>
+          <p class="section-lead">
+            Respostas gerais para ajudar você a se preparar. Detalhes de atendimento e de
+            documentação são confirmados individualmente.
+          </p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item">
+            <summary>
+              <span>Preciso levar documentos na primeira conversa?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Não é necessário reunir todos os documentos antes do contato. Explique
+                brevemente a situação; o escritório poderá indicar quais registros podem ser
+                úteis.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Como funciona uma análise previdenciária?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                A análise pode considerar histórico contributivo, CNIS, documentos de
+                trabalho e, conforme o caso, decisões do INSS e documentos médicos. Os
+                critérios variam conforme a situação.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Quais documentos podem ser necessários?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Dependem do assunto e das circunstâncias. Documentos pessoais, contratos,
+                comprovantes, decisões e registros do histórico costumam ajudar, mas a lista
+                deve ser orientada individualmente.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>É possível analisar documentos digitalmente?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                A disponibilidade e o canal seguro para envio precisam ser confirmados
+                diretamente com o escritório. Evite enviar dados sensíveis sem orientação.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Como funciona o primeiro contato com o escritório?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Informe o assunto resumidamente por um dos canais publicados. O escritório
+                poderá orientar disponibilidade, documentação e próximos passos.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>O escritório atende pessoas de outras cidades?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                O escritório está localizado em Salvador. A disponibilidade de atendimento
+                remoto ou para outras cidades deve ser confirmada diretamente.
+              </p>
+            </div>
+          </details>
+        </div>
+
+        <div class="faq-contact" data-reveal>
+          <div>
+            <h3>Não encontrou sua dúvida?</h3>
+            <p>Explique brevemente o assunto no primeiro contato com o escritório.</p>
+          </div>
+          <a class="button button--gold" href="#" target="_blank"
+            rel="noopener noreferrer" data-whatsapp>
+            <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+            Falar com o escritório
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="location section" id="localizacao" aria-labelledby="location-title"
+      data-nav-section>
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="section-kicker">Localização</p>
+          <h2 id="location-title">Como encontrar o escritório</h2>
+          <p class="section-lead">
+            Atendimento no bairro do Bonfim, em Salvador. Consulte a disponibilidade e o
+            horário antes de se deslocar.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card" data-reveal>
+            <span class="location-icon">
+              <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+            </span>
+            <h3>Advocacia Anderson Luciano</h3>
+            <address>
+              Rua Augusto de Mendonça, nº 3<br>
+              Em frente à Vila Militar — Dendezeiros<br>
+              Bonfim, Salvador — BA<br>
+              CEP 40415-030
+            </address>
+
+            <ul class="location-details">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>
+                Atendimento de segunda a sexta
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+                Ponto de ônibus a aproximadamente 50 metros
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
+                Estacionamento nas proximidades
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+                <a href="tel:+557121372322">(71) 2137-2322</a>
+              </li>
+            </ul>
+
+            <div class="location-actions">
+              <a class="button button--navy"
+                href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Augusto%20de%20Mendon%C3%A7a%2C%203%2C%20Bonfim%2C%20Salvador%2C%20BA%2C%2040415-030"
+                target="_blank" rel="noopener noreferrer">
+                Como chegar
+                <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>
+              </a>
+              <a class="button button--outline-dark" href="#" target="_blank"
+                rel="noopener noreferrer" data-whatsapp>
+                <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="map-wrapper" data-reveal>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d972.163550579664!2d-38.5078518!3d-12.929932700000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7160560c2f39257%3A0x2487a100f15298f0!2sR.%20Augusto%20de%20Mendon%C3%A7a%2C%203%20-%20Bonfim%2C%20Salvador%20-%20BA%2C%2040415-030!5e0!3m2!1spt-BR!2sbr!4v1768164675365!5m2!1spt-BR!2sbr"
+              title="Mapa com a localização da Advocacia Anderson Luciano em Salvador"
+              loading="lazy" allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="final-cta-title">
+      <div class="container final-cta-inner" data-reveal>
+        <div>
+          <p class="section-kicker section-kicker--light">Contato</p>
+          <h2 id="final-cta-title">Precisa de orientação sobre sua situação?</h2>
+          <p>
+            Cada situação possui características próprias e pode exigir análise individual
+            da documentação e das circunstâncias apresentadas.
+          </p>
+        </div>
+        <a class="button button--gold button--large" href="#" target="_blank"
+          rel="noopener noreferrer" data-whatsapp>
+          <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          Falar com o escritório
         </a>
       </div>
     </section>
-
-    <!-- ======= ÁREAS DE ATUAÇÃO ======= -->
-    <section class="areas" id="atuacao" aria-labelledby="titulo-areas">
-      <div class="container">
-
-        <h2 id="titulo-areas" class="titulo-secao">Áreas de Atuação</h2>
-        <p class="subtitulo-secao">Atuamos em diversas frentes do direito para atender suas necessidades com excelência.
-        </p>
-
-        <ul class="grid-areas" role="list">
-
-          <li class="card-area">
-            <span class="card-icone" aria-hidden="true"></span>
-            <h3>Direito Civil</h3>
-            <p><strong>Contratos</strong>, <strong>indenizações</strong>, <strong>responsabilidade civil</strong> e
-              demais questões cíveis.</p>
-          </li>
-
-          <li class="card-area">
-            <span class="card-icone" aria-hidden="true"></span>
-            <h3>Direito Bancário</h3>
-            <p><strong>Contratos bancários</strong>, <strong>juros abusivos</strong>, <strong>crédito</strong>,
-              garantias, <strong>superendividamento</strong> e fraudes digitais.</p>
-          </li>
-
-          <li class="card-area">
-            <span class="card-icone" aria-hidden="true"></span>
-            <h3>Direito Trabalhista</h3>
-            <p><strong>Rescisões</strong>, <strong>verbas trabalhistas</strong>, <strong>assédio</strong> e relações de
-              emprego em geral.</p>
-          </li>
-
-          <li class="card-area">
-            <span class="card-icone" aria-hidden="true"></span>
-            <h3>Direito Empresarial</h3>
-            <p><strong>Constituição de empresas</strong>, <strong>contratos societários</strong> e <strong>recuperação
-                judicial</strong>.</p>
-          </li>
-
-          <li class="card-area">
-            <span class="card-icone" aria-hidden="true"></span>
-            <h3>Direito de Família</h3>
-            <p><strong>Divórcio</strong>, <strong>guarda</strong>, <strong>pensão alimentícia</strong>, inventário e
-              partilha de bens.</p>
-          </li>
-
-          <li class="card-area card-destaque">
-            <span class="card-icone" aria-hidden="true"></span>
-            <h3>Direito Previdenciário</h3>
-            <p><strong>Aposentadorias</strong>, <strong>auxílio-doença</strong>, <strong>pensão por morte</strong>,
-              <strong>BPC/LOAS</strong> e revisão de benefícios.
-            </p>
-          </li>
-
-        </ul>
-
-      </div>
-    </section>
-
-
-    <!-- ======= DETALHE: AÇÕES PREVIDENCIÁRIAS ======= -->
-    <section class="previdenciario" aria-labelledby="titulo-prev">
-      <div class="container">
-        <h2 id="titulo-prev" class="titulo-secao titulo-secao--claro">Nossos serviços</h2>
-        <p class="subtitulo-secao subtitulo-secao--claro">Acompanhamento completo junto ao <strong>INSS</strong> e na
-          <strong>Justiça Federal</strong>.
-        </p>
-
-        <ul class="lista-prev" role="list">
-          <li>Aposentadorias</li>
-          <li>Ações previdenciárias</li>
-          <li>Revisão de contrato bancários</li>
-          <li>Consumidor</li>
-          <li>Cível</li>
-          <li>Auxílio-doença</li>
-          <li>Pensão por Morte</li>
-          <li>BPC / LOAS</li>
-          <li>Revisão de Benefícios</li>
-          <li>Juros abusivos</li>
-
-
-        </ul>
-      </div>
-    </section>
-
-    <!-- ======= DOCUMENTOS QUE PODEM SER ANALISADOS ======= -->
-<section class="documentos" id="documentos" aria-labelledby="titulo-documentos">
-  <div class="container documentos-grid">
-
-    <div class="documentos-texto">
-      <p class="documentos-etiqueta">Documentos que podem ser analisados</p>
-      <h2 id="titulo-documentos" class="documentos-titulo">Não sabe se tem tudo em mãos? Tudo bem.</h2>
-      <p class="documentos-descricao">
-        Você não precisa reunir nada agora. Na conversa inicial, orientamos quais documentos
-        ajudam a entender o seu caso. Alguns dos mais comuns são:
-      </p>
-      <a href="https://wa.me/557183171235?text=Olá,%20gostaria%20de%20saber%20quais%20documentos%20preciso%20reunir."
-        class="btn-documentos" target="_blank" rel="noopener noreferrer">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"
-          style="vertical-align: middle; margin-right: 8px;" aria-hidden="true">
-          <path
-            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-          <path
-            d="M12.001 2C6.478 2 2 6.478 2 12c0 1.887.525 3.647 1.436 5.152L2 22l4.98-1.393A9.955 9.955 0 0 0 12.001 22c5.523 0 10-4.477 10-10S17.524 2 12.001 2zm0 18.16a8.13 8.13 0 0 1-4.146-1.14l-.297-.176-3.023.846.826-2.982-.194-.307a8.13 8.13 0 0 1-1.257-4.401c0-4.494 3.657-8.15 8.15-8.15 4.494 0 8.15 3.656 8.15 8.15 0 4.494-3.656 8.15-8.15 8.15z" />
-        </svg>
-        Saiba quais documentos analisar
-      </a>
-    </div>
-
-    <ul class="documentos-lista" role="list">
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>Extrato do CNIS (Meu INSS)</span>
-      </li>
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>Carteira de trabalho (física ou digital)</span>
-      </li>
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>Carnês e guias de contribuição (GPS)</span>
-      </li>
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>PPP e documentos de atividade especial</span>
-      </li>
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>Laudos e documentos médicos</span>
-      </li>
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>Documentos de trabalho rural</span>
-      </li>
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>Cartas e decisões do INSS</span>
-      </li>
-      <li class="documentos-item">
-        <span class="documentos-check" aria-hidden="true">✓</span>
-        <span>RG, CPF e comprovante de residência</span>
-      </li>
-    </ul>
-
-  </div>
-</section>
-    
-
-    <!-- ======= QUEM SOMOS ======= -->
-    <section class="quem-somos" id="quem-somos" aria-labelledby="titulo-quem-somos">
-      <div class="container">
-        <h2 id="titulo-quem-somos" class="titulo-secao">Quem Somos</h2>
-        <p class="subtitulo-secao">Conheça nosso propósito e nossos valores.</p>
-
-        <div class="quem-somos-grid">
-
-          <div class="quem-somos-missao">
-            <h3>Nossa Missão</h3>
-            <p>
-              Fornecer <strong>serviços jurídicos de alta qualidade</strong>, focando na prestação de
-              serviços <strong>éticos</strong>, <strong>eficientes</strong> e <strong>personalizados</strong>
-              para alcançar os objetivos dos nossos clientes.
-            </p>
-
-            <figure class="quem-somos-logo">
-              <img src="./img/logo_advocia.png" alt="Logo do escritório" loading="lazy" />
-            </figure>
-
-          </div>
-
-
-          <ul class="quem-somos-pilares" role="list">
-            <li>
-              <span class="pilar-icone" aria-hidden="true"></span>
-              <strong>Clientes Satisfeitos</strong>
-              <p>Atendimento humanizado e transparente em cada etapa do processo.</p>
-            </li>
-            <li>
-              <span class="pilar-icone" aria-hidden="true"></span>
-              <strong>Resultados Satisfatórios</strong>
-              <p>Atuação comprometida com as melhores soluções para cada caso.</p>
-            </li>
-            <li>
-              <span class="pilar-icone" aria-hidden="true"></span>
-              <strong>Soluções Inteligentes</strong>
-              <p>Estratégias jurídicas modernas e eficazes para proteger seus direitos.</p>
-            </li>
-          </ul>
-
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- ======= LOCALIZAÇÃO ======= -->
-    <section class="localizacao" id="localizacao" aria-labelledby="titulo-loc">
-      <div class="container">
-
-        <h2 id="titulo-loc" class="titulo-secao">Como nos encontrar</h2>
-
-        <div class="loc-wrapper">
-
-          <address class="loc-info">
-            <h3>Nosso endereço</h3>
-            <p>
-              <strong>R. Augusto de Mendonça, nº 3</strong><br />
-              Em frente à Vila Militar — Dendezeiros<br />
-              Bonfim, <strong>Salvador – BA</strong><br />
-              CEP: 40415-030
-            </p>
-            <ul class="loc-dicas">
-              <li> Ponto de ônibus a 50 metros</li>
-              <li> Estacionamento nas proximidades</li>
-              <li> Atendimento de <strong>segunda a sexta</strong></li>
-            </ul>
-          </address>
-
-          <div class="mapa-wrapper">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d972.163550579664!2d-38.5078518!3d-12.929932700000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7160560c2f39257%3A0x2487a100f15298f0!2sR.%20Augusto%20de%20Mendon%C3%A7a%2C%203%20-%20Bonfim%2C%20Salvador%20-%20BA%2C%2040415-030!5e0!3m2!1spt-BR!2sbr!4v1768164675365!5m2!1spt-BR!2sbr"
-              title="Localização do escritório no Google Maps" loading="lazy" allowfullscreen
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
   </main>
 
-
-  <!-- ======= RODAPÉ / CONTATO ======= -->
-  <footer class="rodape" id="contato">
+  <footer class="site-footer" id="contato">
     <div class="container">
-
-      <div class="rodape-grid">
-
-        <div class="rodape-col">
-          <img src="./img/logo_advocia.png" alt="Logo Advocacia Anderson Luciano" class="rodape-logo" />
-          <p>Comprometidos com a <strong>justiça</strong> e com os <strong>direitos</strong> dos nossos clientes.</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#inicio"
+            aria-label="Advocacia Anderson Luciano — voltar ao início">
+            <img src="./img/logo-monograma.webp" alt="" width="160" height="160"
+              loading="lazy" decoding="async">
+            <span class="brand-text">
+              <strong>Anderson Luciano</strong>
+              <span>Advocacia</span>
+            </span>
+          </a>
+          <p>Atuação jurídica com clareza, responsabilidade e atenção individualizada.</p>
+          <p class="footer-disclaimer">
+            As informações deste site são gerais e não constituem diagnóstico ou promessa
+            de resultado.
+          </p>
         </div>
 
-        <div class="rodape-col">
-          <h3>Contato</h3>
+        <div class="footer-column">
+          <h2>Contato</h2>
           <ul>
-            <li><a href="tel:+557183171235"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="vertical-align: middle; margin-right: 8px;" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" /><path d="M12.001 2C6.478 2 2 6.478 2 12c0 1.887.525 3.647 1.436 5.152L2 22l4.98-1.393A9.955 9.955 0 0 0 12.001 22c5.523 0 10-4.477 10-10S17.524 2 12.001 2zm0 18.16a8.13 8.13 0 0 1-4.146-1.14l-.297-.176-3.023.846.826-2.982-.194-.307a8.13 8.13 0 0 1-1.257-4.401c0-4.494 3.657-8.15 8.15-8.15 4.494 0 8.15 3.656 8.15 8.15 0 4.494-3.656 8.15-8.15 8.15z" /></svg> (71) 98317-1235</a></li>
-            <li><a href="tel:+557121372322">📞 (71) 2137-2322</a></li>
-
-            <li><a href="mailto:andersonlucadv1530@gmail.com">✉️ andersonlucadv1530@gmail.com</a></li>
+            <li>
+              <a href="#" target="_blank" rel="noopener noreferrer" data-whatsapp>
+                <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                (71) 98317-1235
+              </a>
+            </li>
+            <li>
+              <a href="tel:+557121372322">
+                <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+                (71) 2137-2322
+              </a>
+            </li>
+            <li>
+              <a href="mailto:andersonlucadv1530@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                andersonlucadv1530@gmail.com
+              </a>
+            </li>
           </ul>
         </div>
 
-        <div class="rodape-col">
-          <h3>Navegação</h3>
+        <div class="footer-column">
+          <h2>Navegação</h2>
           <ul>
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#quem-somos">Quem somos</a></li>
+            <li><a href="#escritorio">Escritório</a></li>
             <li><a href="#atuacao">Áreas de atuação</a></li>
+            <li><a href="#documentos">Documentos</a></li>
+            <li><a href="#faq">Dúvidas frequentes</a></li>
             <li><a href="#localizacao">Localização</a></li>
           </ul>
         </div>
 
+        <div class="footer-column">
+          <h2>Endereço</h2>
+          <address>
+            Rua Augusto de Mendonça, nº 3<br>
+            Bonfim, Salvador — BA<br>
+            CEP 40415-030
+          </address>
+          <a class="footer-privacy" href="./privacidade.html">Privacidade e uso do site</a>
+        </div>
       </div>
 
-      <p class="rodape-copy">&copy; <time datetime="2026">2026</time> Advocacia Anderson Luciano. Todos os direitos
-        reservados.</p>
-
+      <!-- TODO: incluir OAB/UF somente após confirmação dos dados profissionais. -->
+      <div class="footer-bottom">
+        <p>
+          &copy; <span data-current-year>2026</span> Advocacia Anderson Luciano.
+          Todos os direitos reservados.
+        </p>
+        <a href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+      </div>
     </div>
   </footer>
 
+  <a class="whatsapp-float" href="#" target="_blank" rel="noopener noreferrer"
+    aria-label="Falar com o escritório pelo WhatsApp" data-whatsapp>
+    <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+    <span>Falar no WhatsApp</span>
+  </a>
+
+  <dialog class="service-dialog" id="service-dialog"
+    aria-labelledby="dialog-title" aria-describedby="dialog-intro">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <p class="dialog-category" data-dialog-category>Área de atuação</p>
+          <h2 id="dialog-title" data-dialog-title>Informações sobre a área</h2>
+        </div>
+        <button type="button" class="dialog-close" aria-label="Fechar informações"
+          data-dialog-close>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <div class="dialog-content">
+        <p class="dialog-intro" id="dialog-intro" data-dialog-intro></p>
+
+        <section class="dialog-section" aria-labelledby="dialog-what-title">
+          <h3 id="dialog-what-title">O que é</h3>
+          <p data-dialog-what></p>
+        </section>
+
+        <section class="dialog-section" aria-labelledby="dialog-documents-title">
+          <h3 id="dialog-documents-title">O que normalmente é analisado</h3>
+          <ul class="dialog-list" data-dialog-documents></ul>
+        </section>
+
+        <section class="dialog-section" aria-labelledby="dialog-when-title">
+          <h3 id="dialog-when-title">Quando procurar orientação jurídica</h3>
+          <p data-dialog-when></p>
+        </section>
+
+        <p class="dialog-note">
+          Cada situação depende de análise individual. A documentação e as circunstâncias do
+          caso devem ser avaliadas.
+        </p>
+      </div>
+
+      <footer class="dialog-footer">
+        <button type="button" class="button button--text" data-dialog-close>Voltar</button>
+        <a class="button button--gold" href="#" target="_blank" rel="noopener noreferrer"
+          data-dialog-whatsapp>
+          <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+          Falar com o escritório
+        </a>
+      </footer>
+    </div>
+  </dialog>
 </body>
 </html>

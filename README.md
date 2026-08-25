@@ -1,403 +1,134 @@
-# Advocacia Anderson Luciano — Site Institucional
+# Advocacia Anderson Luciano — Site institucional 2.0
 
-<div align="center">
+Site institucional estático, responsivo e acessível para apresentação do escritório, organização de informações jurídicas gerais e contato com a equipe. A versão 2.0 preserva a identidade em azul-marinho, dourado e branco e torna a navegação mais útil sem realizar diagnóstico jurídico nem prometer resultados.
 
-![Status](https://img.shields.io/badge/Status-Ativo-brightgreen?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-Semântico-e34c26?style=flat-square)
-![CSS3](https://img.shields.io/badge/CSS3-Puro-1572B6?style=flat-square)
-![Responsivo](https://img.shields.io/badge/Responsivo-Mobile%20Ready-blue?style=flat-square)
-![Acessibilidade](https://img.shields.io/badge/Acessibilidade-ARIA%20Labels-green?style=flat-square)
+Site publicado: [victor212-hub.github.io/Site-Advocacia](https://victor212-hub.github.io/Site-Advocacia/)
 
-**Site institucional moderno e responsivo do Escritório de Advocacia Dr. Anderson Luciano**
+## Principais recursos
 
-Apresentando serviços jurídicos, facilitando contato direto e guiando clientes ao escritório.
+- hero com apresentação objetiva e chamadas para contato e áreas de atuação;
+- áreas de atuação pesquisáveis e clicáveis, com conteúdo educativo em painel acessível;
+- busca local, instantânea e sem recarregar a página;
+- documentos organizados por assunto, apresentados como referências que podem variar conforme o caso;
+- perguntas frequentes em accordion;
+- menu responsivo, navegação por âncoras e indicação da seção atual;
+- chamadas para o WhatsApp usando somente o contato já cadastrado no projeto;
+- localização e informações institucionais baseadas nos dados existentes;
+- foco visível, navegação por teclado, atributos ARIA e suporte a `prefers-reduced-motion`;
+- metadados de SEO, Open Graph, dados estruturados, `robots.txt` e `sitemap.xml`;
+- imagens WebP dimensionadas para a interface e ícones para navegador/dispositivos Apple.
 
-[Visualizar Site](#como-acessar) • [Características](#características-principais) • [Tecnologias](#tecnologias-utilizadas)
+O conteúdo das áreas é informativo. A documentação e as circunstâncias de cada situação devem ser avaliadas individualmente por profissional habilitado.
 
-</div>
+## Tecnologias
 
----
+- HTML5 semântico;
+- CSS3 responsivo, sem framework;
+- JavaScript puro, sem biblioteca de interface;
+- Google Fonts;
+- Google Maps incorporado;
+- links diretos para o WhatsApp.
 
-## Sobre o Escritório
+Não há gerenciador de pacotes, etapa de compilação ou dependência de servidor. O projeto pode ser publicado diretamente em hospedagem estática e continua compatível com o GitHub Pages.
 
-O **Escritório de Advocacia Dr. Anderson Luciano** oferece consultoria jurídica de alta qualidade em **Salvador, Bahia**. 
+## Estrutura
 
-Com foco em **ética**, **transparência** e **excelência**, o escritório atua em diversas áreas do direito, com especialização em **Direito Previdenciário**.
-
-**Localização:**  
-R. Augusto de Mendonça, nº 3 (Vila Militar - Dendezeiros) | Bonfim | Salvador – BA | CEP: 40415-030
-
-**Contato:**  
-WhatsApp: [+55 71 98317-1235](https://wa.me/557183171235)
-
----
-
-## Características Principais
-
-**Design Moderno e Profissional**
-- Paleta de cores sofisticada (azul marinho, branco e dourado)
-- Tipografia elegante com **Playfair Display** (títulos) e **Lato** (corpo)
-- Interface limpa e intuitiva
-
-**Totalmente Responsivo**
-- Desktop (layout completo)
-- Tablet (adaptação fluida)
-- Mobile (menu hamburguer CSS-only)
-- Menu hamburguer funcional sem JavaScript
-
-**Integração com WhatsApp**
-- Links diretos para contato via WhatsApp com mensagens pré-configuradas
-- CTA (Call-to-Action) estratégicos em múltiplas seções
-
-**Navegação Intuitiva**
-- Navegação fixa no topo (sticky header)
-- Links âncora para todas as seções principais
-- Smooth scrolling automático
-
-**Acessibilidade**
-- Semântica HTML5 completa
-- Labels ARIA para ícones e elementos funcionais
-- Contraste adequado entre cores
-- Estrutura lógica de headings
-
-**Performance**
-- HTML e CSS puro (sem frameworks pesados)
-- Sem dependências externas desnecessárias
-- Otimizado para carregamento rápido
-- Integração de mapas via iframe
-
----
-
-## Estrutura do Projeto
-
-```
+```text
 Site-Advocacia/
-├── index.html              # Página principal (estrutura HTML5)
-├── style.css               # Folha de estilos completa (CSS3 puro)
-├── img/                    # Pasta com imagens e logos
-│   ├── logo_advocacia_adobe.png
-│   ├── logo_advocia.png
-│   └── foto_frente_advocacia.jpeg
-└── README.md               # Esta documentação
+├── index.html
+├── privacidade.html
+├── style.css
+├── script.js
+├── img/
+│   ├── frente_advocacia.jpeg          # original preservado
+│   ├── logo_advocacia_adobe.png       # original preservado
+│   ├── logo_advocia.png               # original preservado
+│   ├── fachada-escritorio.webp        # versão otimizada, 900 × 975
+│   ├── logo-anderson-luciano.webp     # versão otimizada, 960 × 960
+│   ├── logo-monograma.webp            # versão otimizada, 160 × 160
+│   ├── favicon-32.png                  # favicon, 32 × 32
+│   └── apple-touch-icon.png            # ícone Apple, 180 × 180
+├── robots.txt
+├── sitemap.xml
+├── .nojekyll
+├── LICENSE.txt
+└── README.md
 ```
 
----
+## Teste local
 
-## Seções do Site
+Abrir `index.html` diretamente funciona para uma conferência rápida. Para reproduzir melhor o comportamento de uma hospedagem, use um servidor HTTP local na raiz do projeto.
 
-| Seção | Funcionalidade |
-|-------|---|
-| **Header / Navegação** | Navegação fixa com logo, menu responsivo e botão de contato WhatsApp |
-| **Hero** | Apresentação principal com CTA e chamada para contato |
-| **Áreas de Atuação** | 6 cards com especialidades jurídicas (Civil, Bancário, Trabalhista, Empresarial, Família, Previdenciário) |
-| **Serviços Previdenciários** | Detalhe com lista de ações e acompanhamentos especializados |
-| **Documentos** | Orientação sobre quais documentos podem ser analisados |
-| **Quem Somos** | Missão, valores e pilares do escritório |
-| **Localização** | Endereço completo + mapa interativo do Google Maps |
-| **Contato / Rodapé** | Informações de contato, navegação secundária e copyright |
+Com Python:
 
----
-
-## Tecnologias Utilizadas
-
-**Frontend**
-- **HTML5** — Marcação semântica com `<header>`, `<nav>`, `<section>`, `<article>`, `<address>`, `<footer>`
-- **CSS3 Puro** — Sem dependências, sem frameworks
-  - Flexbox para layouts fluidos
-  - Grid CSS para seções responsivas
-  - Media queries para adaptabilidade
-  - Transições e transformações
-  - CSS variables (quando aplicável)
-
-**Serviços Externos**
-- **Google Fonts** — [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) (titulação elegante) e [Lato](https://fonts.google.com/specimen/Lato) (corpo)
-- **Google Maps Embed** — Mapa interativo incorporado via iframe
-- **WhatsApp API** — Links de contato via protocolo `wa.me`
-
-**Não Utiliza**
-- JavaScript (layout 100% CSS)
-- Frameworks CSS (Bootstrap, Tailwind, etc.)
-- Dependências NPM
-- Build process
-
----
-
-## Responsividade & Breakpoints
-
-O site utiliza três breakpoints principais:
-
-```css
-/* Desktop (padrão) */
-/* Navegação horizontal, layout multi-coluna */
-
-/* Tablet (máx. 900px) */
-@media (max-width: 900px) {
-  - Localização em coluna única
-  - Ajustes de espaçamento
-}
-
-/* Mobile (máx. 680px) */
-@media (max-width: 680px) {
-  - Menu hamburguer (CSS-only)
-  - Cards em coluna única
-  - Tipografia ajustada
-  - Elementos em stack vertical
-}
+```powershell
+cd "C:\caminho\para\Site-Advocacia"
+python -m http.server 8000
 ```
 
-**Menu Hamburguer (CSS-Only)**
-
-O menu hamburguer funciona através de um checkbox HTML + labels CSS sem qualquer JavaScript:
-
-```html
-<input type="checkbox" id="menu-toggle" class="menu-toggle" />
-<label for="menu-toggle" class="menu-label">☰</label>
-<nav class="navegacao"><!-- menu --></nav>
-```
-
----
-Estratégia de Design
-
-**Identidade Visual**
-- **Cor Primária:** #112138 (azul marinho escuro)
-- **Cor Secundária:** #49a311 (verde vibrante)
-- **Cor de Destaque:** #d4a94a (dourado)
-- **Fundo:** #100f0f (preto muito escuro) e #F7F7FF (branco puro)
-
-**Tipografia**
-- **Títulos:** Playfair Display (elegância, serifa)
-- **Corpo:** Lato 400/700 (legibilidade, sem serifa)
-- **Tamanhos fluidos:** `clamp()` para tipografia responsiva
-
-**Hierarquia Visual**
-### Hierarquia Visual
-- Cards com overflow e backdrops para profundidade
-- Sombras sutis para elevação
-- Espaçamento generoso para respiro visual
-- Transições suaves em interações
-
----
-Como Acessar
-
-**Local (Desenvolvimento)**
-### Local (Desenvolvimento)
-1. Clone ou baixe este repositório
-2. Abra `index.html` diretamente no navegador
-3. Navegue entre as seções usando o menu ou scroll
-
-```bash
-# Exemplo com VS Code
-cd Site-Advocacia
-code .
-# Depois abra index.html com Live Server ou similar
-```
-**Online**
-
-### Online
-O site está pronto para ser deployado em qualquer serviço de hospedagem estática:
-- **GitHub Pages**
-- **Netlify**
-- **Vercel**
-- **Servidor tradicional** (Apache, Nginx, etc.)
-
----Checklist de Funcionalidades
-
-- Navegação responsiva com menu hamburguer CSS-only
-- Header sticky com logo e CTA
-- Hero section com chamada para contato
-- Grid de cards com áreas de atuação
-- Seção de serviços especializados
-- Formulário de orientação de documentos
-- Seção "Quem Somos" com missão e valores
-- Integração de mapa Google Maps
-- Rodapé com links e informações
-- Acessibilidade (ARIA labels, semântica)
-- Meta tags para SEO e redes sociais (Open Graph)
-- Favicon personalizado
-- Otimização mobile-first
-- Favicon personalizado
-- ✅ Otimização mobile-first
-- ✅ Performance (sem dependências pesadas)
-
----
-
-## 🔍 SEO & Meta Tags
-
-O site inclui meta tags essenciais para SEO e redes sociais:
-
-```html
-<meta name="description" content="..." />
-<meta property="og:title" content="..." />
-<meta property="og:description" content="..." />
-<meta property="og:image" content="..." />
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="pt_BR" />
-```
-
-Isso garante exibição otimizada ao compartilhar em:
-- 🔗 Google Search
-- 💬 WhatsApp
-- 📘 Facebook
-- 🐦 Twitter/X
-- 📱 LinkedIn
-
----
-
-## 📄 Estrutura HTML
-
-O HTML segue uma estrutura semântica clara:
+Depois acesse [http://localhost:8000](http://localhost:8000). Encerre o servidor com `Ctrl+C`.
 
-```
-<html lang="pt-BR">
-  <head>
-    <!-- Meta tags, fonts, stylesheets -->
-  </head>
-  <body>
-    <header> (Cabeçalho e navegação)
-    <main>
-      <section id="inicio"> (Hero)
-      <section id="atuacao"> (Áreas)
-      <section> (Previdenciário)
-      <section id="documentos"> (Documentos)
-      <section id="quem-somos"> (Quem Somos)
-      <section id="localizacao"> (Localização)
-    </main>
-    <footer> (Rodapé)
-  </body>
-</html>
-```
-
----
-
-## 🎨 Arquivo CSS
-
-O `style.css` está organizado em seções bem comentadas:
+Checklist recomendado antes de publicar:
 
-```css
-/* Reset básico */
-/* Base geral (body, fonts) */
-/* Cabeçalho / Navegação */
-/* Hero */
-/* Áreas de atuação (cards) */
-/* Seção previdenciária */
-/* Localização */
-/* Rodapé */
-/* Quem somos */
-/* Documentos */
-/* Responsividade */
-```
+1. Verifique menu, âncoras, busca, cards, painel de detalhes, filtros de documentos e FAQ.
+2. Teste a navegação somente com teclado, incluindo `Tab`, `Shift+Tab`, `Enter`, `Espaço` e `Esc`.
+3. Confira as larguras de 320, 360, 375, 390, 412 e 430 px, além de tablet e desktop.
+4. Confirme que não existe rolagem horizontal e que os botões têm área confortável para toque.
+5. Abra o console do navegador e confirme que não há erros.
+6. Teste os links internos, o mapa, “Como chegar” e o WhatsApp sem enviar mensagens involuntariamente.
+7. Revise os dados profissionais e o conteúdo jurídico antes de cada publicação.
 
-Tamanho: ~1,200 linhas bem organizadas com comentários descritivos.
+## Publicação no GitHub Pages
 
----Pontos de Destaque
+O site usa caminhos relativos para os arquivos locais e não precisa de build. No repositório do GitHub:
 
-**1. tos de Destaque
+1. Abra **Settings → Pages**.
+2. Em **Build and deployment**, selecione publicação a partir de uma branch.
+3. Escolha a branch de produção e a pasta `/ (root)`.
+4. Salve e aguarde a publicação.
 
-### 1. **Menu Hamburguer 100% CSS**
-**2. Tipografia Fluida**
+O arquivo `.nojekyll` informa ao GitHub Pages que o conteúdo deve ser servido diretamente, sem processamento do Jekyll.
 
-Uso de `clamp()` para tamanhos que se adaptam fluidamente entre breakpoints
+Como este é um site de projeto, o GitHub o publica no subdiretório `/Site-Advocacia/`; por isso, o `robots.txt` também fica nesse subdiretório. O sitemap continua disponível pela URL absoluta declarada no arquivo e pode ser enviado diretamente às ferramentas de busca. Com um domínio próprio, `robots.txt` e `sitemap.xml` passarão a ficar na raiz do domínio.
 
-**3. Grid Responsivo**
+## Domínio próprio no futuro
 
-`grid-template-columns: repeat(auto-fill, minmax())` para cards que se adaptam automaticamente
+Não crie o arquivo `CNAME` antes de definir o domínio. Quando o domínio estiver disponível:
 
-**4. Integração WhatsApp**
+1. Configure os registros DNS conforme a [documentação oficial do GitHub Pages](https://docs.github.com/pt/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site). Para um subdomínio como `www`, o destino normalmente será `victor212-hub.github.io`, sem o nome do repositório; para o domínio raiz, siga os registros vigentes indicados pelo GitHub.
+2. Cadastre o domínio em **Settings → Pages → Custom domain**. O GitHub poderá criar ou atualizar o arquivo `CNAME` com uma única linha contendo o domínio.
+3. Aguarde a validação do DNS e ative **Enforce HTTPS** quando a opção estiver disponível.
+4. Troque todas as URLs absolutas do endereço atual pelo novo domínio. Isso inclui, no mínimo:
+   - URL canônica, Open Graph e dados estruturados em `index.html`;
+   - diretiva `Sitemap` em `robots.txt`;
+   - elemento `<loc>` em `sitemap.xml`.
+5. Pesquise por `victor212-hub.github.io` em todo o projeto para garantir que nenhuma referência antiga permaneceu.
 
-Links diretos `wa.me/` com mensagens pré-configuradas em cada CTA
+Os caminhos relativos de CSS, JavaScript e imagens não precisam ser alterados nessa migração.
 
-**5. Design Acessível**
-mensagens pré-configuradas em cada CTA
-Customização
+## Manutenção responsável
 
-**Mudar Cores**
+- Não publique OAB, horários, e-mail, endereço, telefones ou nomes sem confirmação.
+- Não transforme os textos educativos em promessa de direito ou resultado.
+- Ao incluir uma nova área, atualize tanto o conteúdo exibido quanto os termos usados pela busca.
+- Comprima novas imagens e informe `width` e `height` no HTML para reduzir mudanças de layout.
+- Atualize a data do `sitemap.xml` quando houver alteração editorial relevante.
 
-Edit as cores principais em `style.css`:
-```css
---cor-primaria: #112138;
---cor-secundaria: #49a311;
---cor-destaque: #d4a94a;
-```
+## Informações que ainda precisam ser confirmadas
 
-**Ajustar Contato WhatsApp**
+- número de inscrição OAB/UF dos profissionais;
+- composição atual da equipe: os materiais originais e a fachada mencionam Dr. Anderson
+  Luciano, Dra. Ana Maria Costa e Dr. Ercio Costa, mas a versão pública anterior destacava
+  apenas Dr. Anderson Luciano;
+- horário exato de atendimento;
+- disponibilidade de atendimento remoto ou para outras cidades;
+- eventual atuação nas áreas Administrativa e de salário-maternidade, citadas somente na
+  fachada, e em Direito Penal, citado apenas nos metadados antigos;
+- qualificação completa do responsável pelo tratamento de dados, caso o aviso técnico de
+  privacidade seja convertido em uma política jurídica abrangente.
 
-Troque o número e mensagem nos links `wa.me`:
-```html
-<a href="https://wa.me/557183171235?text=...">
-```
+Esses dados não foram completados por inferência na versão 2.0.
 
-**Adicionar Seções**
+## Licença
 
-Crie uma nova `<section>` e adicione estilos ao CSS mantendo a estrutura existente
-
-**Trocar Fonts**
-/wa.me/557183171235?text=...">
-```Contato & Suporte
-
-**Escritório:**
-- R. Augusto de Mendonça, nº 3, Bonfim, Salvador – BA
-- WhatsApp: [+55 71 98317-1235](https://wa.me/557183171235)
--Trocar Fonts
-Altere os imports em `<head>` e atualize `font-family` no CSS
-
----
-
-## 📞 Contato & Suporte
-
-**Eitório:**
-- 📍 R. Augusto de Mendonça, nº 3, Bonfim, Salvador – BA
-- 📱 WhatsApp: [+55 71 98317-1235](https://wa.me/557183171235)
-- 🕐 Horário: Seg-Sex, 9h-17h
-
-**Sobre o Site:**
-ParAutor & Desenvolvimento
-
-**Site desenvolvido com foco em:**
-- Performance (sem dependências)
-- Acessibilidade (WCAG guidelines)
-- Responsividade (mobile-first)
-- SEO (meta tags, semântica)
--
----
-
-## ✍️ Autor & Desenvolvimento
-
-**Site desenvolvido com foco em:**
-- 🎯 Performance (sem dependências)
-- ♿ Acessibilidade (WCAG guidelines)
-- 📱 Responsi(mobile-first)
-- 🔍 SEO (meta tags, semântica)
-- 🎨 Design moderno e profissional
-
----
-
-<div align="center">
-
-**[⬆ Voltar ao topo](#advocacia-anderson-luciano--site-institucional)**
-
-Desenvolvido com ❤️ para excelência jurídica.
-
-</div>
-
-O menu hamburguer no mobile funciona **sem JavaScript**, usando apenas CSS com o truque de `checkbox` + `label`.
-
----
-
-
-## Advogados do escritório
-
-- Dr. Anderson Luciano
-- Dr. Ercio Costa
-- Dra. Ana Maria Costa
-
----
-
-## Endereço
-
-R. Augusto de Mendonça, nº 3 — Em frente à Vila Militar  
-Dendezeiros, Bonfim — Salvador, BA  
-CEP: 40415-030
-
----
-
-*Desenvolvido com HTML5 e CSS3 puro.*
+Consulte [LICENSE.txt](LICENSE.txt). Imagens, marcas e dados profissionais devem ser usados somente com a autorização de seus titulares.

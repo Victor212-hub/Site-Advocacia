@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://victor212-hub.github.io/Site-Advocacia/sitemap.xml
