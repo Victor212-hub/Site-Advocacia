@@ -11,7 +11,7 @@
 
   <title>AL Advogados Associados | Salvador — BA</title>
 
-  <link rel="canonical" href="https://victor212-hub.github.io/Site-Advocacia/">
+  <link rel="canonical" href="https://site-advocacia-rho-topaz.vercel.app/">
   <link rel="icon" href="./img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
   <link rel="preload" href="./img/logo-monograma.webp" as="image"
@@ -23,9 +23,9 @@
   <meta property="og:title" content="AL Advogados Associados | Salvador — BA">
   <meta property="og:description"
     content="Informações sobre áreas de atuação, documentos e contato com o escritório em Salvador.">
-  <meta property="og:url" content="https://victor212-hub.github.io/Site-Advocacia/">
+  <meta property="og:url" content="https://site-advocacia-rho-topaz.vercel.app/">
   <meta property="og:image"
-    content="https://victor212-hub.github.io/Site-Advocacia/img/logo-al-advogados-associados.webp">
+    content="https://site-advocacia-rho-topaz.vercel.app/img/logo-al-advogados-associados.webp">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="1024">
   <meta property="og:image:type" content="image/webp">
@@ -35,7 +35,7 @@
   <meta name="twitter:description"
     content="Informações sobre áreas de atuação, documentos e contato com o escritório em Salvador.">
   <meta name="twitter:image"
-    content="https://victor212-hub.github.io/Site-Advocacia/img/logo-al-advogados-associados.webp">
+    content="https://site-advocacia-rho-topaz.vercel.app/img/logo-al-advogados-associados.webp">
   <meta name="twitter:image:alt" content="Logo AL Advogados Associados">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,8 +52,8 @@
       "@type": "LegalService",
       "name": "AL Advogados Associados",
       "description": "Escritório de advocacia com atuação em questões previdenciárias, cíveis, bancárias, trabalhistas, empresariais e de família.",
-      "url": "https://victor212-hub.github.io/Site-Advocacia/",
-      "image": "https://victor212-hub.github.io/Site-Advocacia/img/logo-al-advogados-associados.webp",
+      "url": "https://site-advocacia-rho-topaz.vercel.app/",
+      "image": "https://site-advocacia-rho-topaz.vercel.app/img/logo-al-advogados-associados.webp",
       "telephone": [
         "+55 71 98317-1235",
         "+55 71 2137-2322"
@@ -66,7 +66,15 @@
         "addressRegion": "BA",
         "postalCode": "40415-030",
         "addressCountry": "BR"
-      }
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ]
     }
   </script>
 </head>
@@ -163,6 +171,10 @@
         <img src="./img/logo-monograma.webp"
           alt="Símbolo AL — AL Advogados Associados" width="160" height="160"
           fetchpriority="high" decoding="async">
+        <span class="brand-name" aria-hidden="true">
+          <span class="brand-name__main">AL Advogados</span>
+          <span class="brand-name__sub">Associados</span>
+        </span>
       </a>
 
       <button class="menu-toggle" type="button" aria-controls="navegacao-principal"
@@ -770,7 +782,7 @@
             <ul class="location-details">
               <li>
                 <svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>
-                Atendimento de segunda a sexta
+                Atendimento de segunda a sexta, das 8h às 17h
               </li>
               <li>
                 <svg class="icon" aria-hidden="true"><use href="#icon-pin"></use></svg>
