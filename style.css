@@ -391,6 +391,36 @@ address {
   object-fit: contain;
 }
 
+.brand--header {
+  gap: 0.7rem;
+  text-decoration: none;
+}
+
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.brand-name__main {
+  color: var(--cream-50);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.brand-name__sub {
+  margin-top: 0.22rem;
+  color: var(--gold-400);
+  font-family: "Lato", "Segoe UI", Arial, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.34em;
+}
+
 .menu-toggle {
   position: relative;
   z-index: 1040;
@@ -2066,6 +2096,14 @@ body.nav-open .site-nav {
 
   .brand--header img {
     width: 64px;
+  }
+
+  .brand-name__main {
+    font-size: 1.12rem;
+  }
+
+  .brand-name__sub {
+    font-size: 0.7rem;
   }
 
   .menu-toggle,
